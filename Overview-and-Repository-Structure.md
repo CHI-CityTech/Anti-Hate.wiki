@@ -1,4 +1,10 @@
-## Overview-and-Repository-Structure
+# CHI / Anti-Hate Repository Specification
+
+## Overview
+
+This specification provides a structured approach for organizing and managing the **Anti-Hate Initiative** within the **CHI** GitHub Organization. The repository is designed to facilitate clear tracking of tasks, maintain organized documentation, and coordinate outreach, logistics, and advertising efforts for the April 2025 event and all related activities.
+
+### Repository Structure
 
 ```plaintext
 anti-hate/
