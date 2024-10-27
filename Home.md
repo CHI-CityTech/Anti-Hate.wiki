@@ -13,16 +13,6 @@ The three-year CUNY Anti-Hate Initiative confronts hate in the United States. Ea
 In the 2023-24 academic year a variety of initiatives were launched and executed.  This information is mostly codified at the [Anti-Hate Web site](https://sites.google.com/view/citytech-ccsd/home).
    
 Focusing this year on African-American and Hispanic culture we hope to break chains of stereotyping, prejudice, and violence through multi-disciplinary actions.  This Project is to organize the maigerial and administrative components of this initiative.  It will include resource allocation, scheduling, and personal assignments.
-
-
-# CHI / Anti-Hate Repository Specification
-
-## Overview
-
-This specification provides a structured approach for organizing and managing the **Anti-Hate Initiative** within the **CHI** GitHub Organization. The repository is designed to facilitate clear tracking of tasks, maintain organized documentation, and coordinate outreach, logistics, and advertising efforts for the April 2024 event.
-
-## Repository Structure
-
 The **Anti-Hate** repository will be organized as follows:
 
 ```plaintext
