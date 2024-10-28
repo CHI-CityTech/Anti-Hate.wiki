@@ -1,16 +1,16 @@
 Welcome to the Anti-Hate wiki!
 
-We use this wiki for detailed documentaiton about the organization, management, and other structured manuals.
+We use this wiki for detailed documentation about the organization, management, and other structured manuals.
 
 # Anti-Hate
-Project Management for the City Tech contribution to the CUNY Anti-Hate campaign
+Project Management for the City Tech contribution to the [CUNY Anti-Hate Initiative](https://www.cuny.edu/news/cuny-to-distribute-550000-from-the-new-york-city-council-to-expand-university-anti-hate-efforts/)
 
 The three-year CUNY Anti-Hate Initiative confronts hate in the United States. Each year focuses on a different target population
 * 2023-24 Asian-American, Pacific Islander, and Jewish communities
 * 2024-25 Hispanic and African-American communities
 * 2025-26 Islamic and LGBTQ communities
 
-In the 2023-24 academic year a variety of initiatives were launched and executed.  This information is mostly codified at the [Anti-Hate Web site](https://sites.google.com/view/citytech-ccsd/home).
+In the 2023-24 academic year a variety of initiatives were launched and executed under the title *Shedding Light*, more of which can be found  at its [Web site](https://sites.google.com/view/citytech-ccsd/home).
    
 Focusing this year on African-American and Hispanic culture we hope to break chains of stereotyping, prejudice, and violence through multi-disciplinary actions.  This Project is to organize the maigerial and administrative components of this initiative.  It will include resource allocation, scheduling, and personal assignments.
 The **Anti-Hate** repository will be organized as follows:
@@ -69,8 +69,7 @@ sub_project_template/
 
 - **README.md**: (This document) Provides an overview of the initiative, links to key sections, and a quick summary of responsibilities.
 - **docs/**: Contains all core planning documents, including:
-  - **Outreach_Guide.md**: Detailed guide for department and community outreach, including contact details.
-  - **Event_Planning_Guide.md**: Comprehensive event planning steps, with timelines and responsible teams.
+  - **Budget.md**
   - **Security_Plan.md**: Guidelines for public safety, crowd control, and emergency protocols.
 - **advertising/**: Houses advertising assets and schedules.
 - **outreach/**: Documentation related to engagement with departments, external partners, and community groups.
